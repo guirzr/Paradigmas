@@ -1,0 +1,10 @@
+Exterior:
+Maior valor salarial encontrado no exterior: 450k ano para senior 
+Média por ano: 100k - 150k 
+
+Brasil: 
+SP : 7.000,00 R$ - 12.000,00 R$ Mês 
+PR:  5.500,00 R$ - 9.000,00 R$ Mês
+Maringá 5.700,00 R$ - 7.200,00 R$ Mês 
+
+Paradigma principal da linguagem Golang é imperativo, estruturado e concorrente, focando em simplicidade e alto desempenho.  
